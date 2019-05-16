@@ -15,22 +15,18 @@ Hemos hecho una replica del Buscaminas Clásico, que tiene las siguientes caract
 ### Abrir una casilla con 0(coord+A):
 
 ###Antes:
-
+***
 ![](https://github.com/aigora/twE105-omar-edu-nacho/blob/master/images/Buscaminas/antes_%20expandir.png)
-
+***
 ###Después:
+***
 ![](https://github.com/aigora/twE105-omar-edu-nacho/blob/master/images/Buscaminas/despues_expandir.png)
-
+***
 ###Poner Bandera (coord+B):
-
+***
 ![](https://github.com/aigora/twE105-omar-edu-nacho/blob/master/images/Buscaminas/Bandera.png)
-
+***
 ###Abrir Bomba (perder):
-
+***
 ![](https://github.com/aigora/twE105-omar-edu-nacho/blob/master/images/Buscaminas/perder.png)
-
-***
-
-***
-
 ***
