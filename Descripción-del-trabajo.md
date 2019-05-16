@@ -1,1 +1,1 @@
-prueba
+![](https://github.com/aigora/twE105-omar-edu-nacho/blob/master/videos/Buscaminas_Abrir.mp4)
