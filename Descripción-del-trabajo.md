@@ -12,9 +12,7 @@ Hemos creado un programa que resuelve cualquier laberinto (que tenga solución) 
 
 * Guarda la puntuación en un fichero y muestra el top 10.
 
-<video src="https://github.com/aigora/twE105-omar-edu-nacho/blob/master/images/Laberinto/Jugar.mp4" width="320" height="200" controls preload></video>
-
-
+Aquí se puede ver cómo es el laberinto: [Vídeo del Laberinto](https://youtu.be/UkGLcjbR2rE)
 
 # Buscaminas:
 
