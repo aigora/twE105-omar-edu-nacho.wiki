@@ -28,3 +28,5 @@ Hemos hecho una replica del Buscaminas Clásico, que tiene las siguientes caract
 ***
 ![](https://github.com/aigora/twE105-omar-edu-nacho/blob/master/images/Buscaminas/perder.png)
 ***
+### Después de ganar
+![](https://github.com/aigora/twE105-omar-edu-nacho/blob/master/images/Buscaminas/Puntuaciones.png)
