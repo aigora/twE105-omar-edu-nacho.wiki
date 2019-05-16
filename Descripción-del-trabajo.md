@@ -12,7 +12,7 @@ Hemos creado un programa que resuelve cualquier laberinto (que tenga solución) 
 
 * Guarda la puntuación en un fichero y muestra el top 10.
 
-## [Vídeo del Laberinto](https://youtu.be/UkGLcjbR2rE)
+### [Vídeo del Laberinto](https://youtu.be/UkGLcjbR2rE)
 
 # Buscaminas:
 
@@ -47,6 +47,6 @@ Hemos hecho una replica del Buscaminas Clásico, que tiene las siguientes caract
 ### Después de ganar
 ![](https://github.com/aigora/twE105-omar-edu-nacho/blob/master/images/Buscaminas/Puntuaciones.png)
 
-
+### [Vídeo del Buscaminas](https://youtu.be/cbwvlOrW5SQ)
 
 
