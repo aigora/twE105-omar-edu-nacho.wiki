@@ -8,12 +8,14 @@ Hemos hecho una replica del Buscaminas Clásico, que tiene las siguientes caract
 * Se pierde al abrir una bomba y se gana cuando todas las casillas tienen bandera o fueron abiertas.
 * Calcula la puntuación en función del nivel y el tiempo tardado y muestra el top 10.
 
-Abrir una casilla con 0(coord+A):
-Antes:
+## Aquí algunos ejemplos:
+
+### Abrir una casilla con 0(coord+A):
+###Antes:
 ![](https://github.com/aigora/twE105-omar-edu-nacho/blob/master/images/Buscaminas/antes_%20expandir.png)
-Después:
+###Después:
 ![](https://github.com/aigora/twE105-omar-edu-nacho/blob/master/images/Buscaminas/despues_expandir.png)
-Poner Bandera (coord+B):
+###Poner Bandera (coord+B):
 ![](https://github.com/aigora/twE105-omar-edu-nacho/blob/master/images/Buscaminas/Bandera.png)
-Abrir Bomba (perder):
+###Abrir Bomba (perder):
 ![](https://github.com/aigora/twE105-omar-edu-nacho/blob/master/images/Buscaminas/perder.png)
