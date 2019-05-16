@@ -1,3 +1,5 @@
+
+***
 # **Buscaminas:**
 
 Hemos hecho una replica del Buscaminas Clásico, que tiene las siguientes características:
@@ -26,3 +28,9 @@ Hemos hecho una replica del Buscaminas Clásico, que tiene las siguientes caract
 ###Abrir Bomba (perder):
 
 ![](https://github.com/aigora/twE105-omar-edu-nacho/blob/master/images/Buscaminas/perder.png)
+
+***
+
+***
+
+***
