@@ -1,4 +1,19 @@
-# **Buscaminas:**
+# Laberinto 
+
+Hemos creado un programa que resuelve cualquier laberinto (que tenga solución) por el camino más corto y tiene las siguientes características:
+
+* El laberinto pone la posición inicial y la meta de forma aleatoria (con ciertas condiciones).
+
+* El usuario juega con las letras w,a,s y d para moverse arriba, izquierda, abajo y derecha para llegar a la meta.
+
+* La maquina resuelve el laberinto, da el número mínimo de pasos y dibuja el camino más corto con flechas.
+
+* Calcula la puntuación teniendo en cuenta el tiempo tardado y si se ha hecho en pocos pasos.
+
+* Guarda la puntuación en un fichero y muestra el top 10.
+
+
+# Buscaminas:
 
 Hemos hecho una replica del Buscaminas Clásico, que tiene las siguientes características:
 
@@ -30,3 +45,7 @@ Hemos hecho una replica del Buscaminas Clásico, que tiene las siguientes caract
 ***
 ### Después de ganar
 ![](https://github.com/aigora/twE105-omar-edu-nacho/blob/master/images/Buscaminas/Puntuaciones.png)
+
+
+
+
