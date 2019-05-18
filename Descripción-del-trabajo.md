@@ -18,6 +18,10 @@ Si quiere ver gráficamente cómo funciona un resolvedor de laberinto, le recomi
 
 Ya tenemos las posiciones que del camino más corto y ahora una función muy interesante es `imprime_matriz_con_flechas` lo que hace es resta una posición con la anterior ejem (3,2)-(3,3)=(0,-1) -1 en el eje Y significa que se ha movido hacía arriba por lo que dibujará en esa posición `^`, otro ejem (2,7)-(1,7)=(1,0) 1 en eje X significa un movimiento a la derecha, dibujará `>`, etc...(<,>,v,^).
 
+`jugar_lab` Esta función permite al usuario moverse con las teclas (w, d, s, a), devuelve el número de pasos (se tiene en cuenta en la puntuación) y se acaba cuando llega a la meta.
+
+
+
 ### [Vídeo del Laberinto](https://youtu.be/UkGLcjbR2rE)
 
 # Buscaminas:
