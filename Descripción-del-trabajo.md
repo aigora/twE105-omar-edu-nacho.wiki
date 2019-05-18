@@ -20,16 +20,16 @@ Ya tenemos las posiciones del camino más corto y ahora una función muy interes
 
 `jugar_lab` Esta función permite al usuario moverse con las teclas (w, d, s, a), devuelve el número de pasos  y se acaba cuando llega a la meta.
 
-`ti=clock();`
-`while(v_x[i-1]!=x_fin||v_y[i-1]!=y_fin){//Mientras no se llegá a la meta`
-	`tf=clock();`
-	`if((tf-ti)/CLOCKS_PER_SEC>0.2){//Es decir tiempo entre pasos es al menos de 0.2 segundos`
-		`ti=clock();`
-		`system("cls");`
-		`imprime_matriz_lab(mapa,v_x[i],v_y[i],x_fin,y_fin);`
-		`i++;`
-	`}`
-`}`
+`ti=clock();
+while(v_x[i-1]!=x_fin||v_y[i-1]!=y_fin){//Mientras no se llegá a la meta
+	tf=clock();
+	if((tf-ti)/CLOCKS_PER_SEC>0.2){//Es decir tiempo entre pasos es al menos de 0.2 segundos
+		ti=clock();
+		system("cls");
+		imprime_matriz_lab(mapa,v_x[i],v_y[i],x_fin,y_fin);
+		i++;
+	}
+}`
 Esta parte del código hace que la maquina resuelva el el laberinto (por el camino más corto) moviendo la O a la M (0.2 segundos entre pasos). 
 
 
