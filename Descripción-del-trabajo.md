@@ -24,10 +24,10 @@ Ya tenemos las posiciones del camino más corto y ahora una función muy interes
 while(v_x[i-1]!=x_fin||v_y[i-1]!=y_fin){//Mientras no se llegá a la meta
 	tf=clock();
 	if((tf-ti)/CLOCKS_PER_SEC>0.2){//Es decir tiempo entre pasos es al menos de 0.2 segundos
-	***	ti=clock();
-	***	system("cls");
-	***	imprime_matriz_lab(mapa,v_x[i],v_y[i],x_fin,y_fin);
-	***	i++;
+		ti=clock();
+		system("cls");
+		imprime_matriz_lab(mapa,v_x[i],v_y[i],x_fin,y_fin);
+		i++;
 	}
 }`
 Esta parte del código hace que la maquina resuelva el el laberinto (por el camino más corto) moviendo la O a la M (0.2 segundos entre pasos). 
@@ -41,7 +41,7 @@ Hemos hecho una replica del Buscaminas Clásico, que tiene las siguientes caract
 
 * El mapa se crea de forma aleatoria y se puede eligir la dificultad (Cambiando la posibilidad de que haya más bombas).
 * Se juega poniendo las coordenadas del punto (ejem 4 7) y una letra A (Abrir) o B (Bandera).
-* Al eligir una casilla que tiene 0, el Buscaminas se expande mostrando muchas casillas alrededor (mediante una función recursiva).
+* Al eligir una casilla que tiene 0, el Buscaminas se expande mostrando muchas casillas alrededor (mediante una función recursiva llamdad `Expandir`).
 * Se pierde al abrir una bomba y se gana cuando todas las casillas tienen bandera o fueron abiertas.
 * Calcula la puntuación en función del nivel y el tiempo tardado y muestra el top 10.
 
@@ -65,6 +65,9 @@ Hemos hecho una replica del Buscaminas Clásico, que tiene las siguientes caract
 
 ![](https://github.com/aigora/twE105-omar-edu-nacho/blob/master/images/Buscaminas/perder.png)
 
+`crear_buscaminas` Esta función pone las bombas de forma aleatoria (pone más o menos dependiendo del nivel) y después pone en cada casilla en número de bombas que tiene alrededor y usa esta función `bombas_alrededor` para simplificar esta tarea.
+
+La función `jugar` imprime los elementos de la matriz como ".", menos los puntos que ha elegido el usuario que pone su número o una B en función si esa coordenada lleva asociada la letra A o B.
 
 ### [Vídeo del Buscaminas](https://youtu.be/cbwvlOrW5SQ)
 
