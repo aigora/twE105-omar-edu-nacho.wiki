@@ -16,10 +16,21 @@ La función más importante del Laberinto es `avanzar_4_sentidos` es una funció
 
 Si quiere ver gráficamente cómo funciona un resolvedor de laberinto, le recomiendo este [vídeo](https://www.youtube.com/watch?v=GBkOXoQoi-M).
 
-Ya tenemos las posiciones que del camino más corto y ahora una función muy interesante es `imprime_matriz_con_flechas` lo que hace es resta una posición con la anterior ejem (3,2)-(3,3)=(0,-1) -1 en el eje Y significa que se ha movido hacía arriba por lo que dibujará en esa posición `^`, otro ejem (2,7)-(1,7)=(1,0) 1 en eje X significa un movimiento a la derecha, dibujará `>`, etc...(<,>,v,^).
+Ya tenemos las posiciones del camino más corto y ahora una función muy interesante también es `imprime_matriz_con_flechas` lo que hace es resta entre posición y la anterior ejem (3,2)-(3,3)=(0,-1) -1 en el eje Y significa que se ha movido hacía arriba por lo que dibujará en esa posición `^`, otro ejem (2,7)-(1,7)=(1,0) 1 en eje X significa un movimiento a la derecha, dibujará `>`, etc...(<,>,v,^).
 
-`jugar_lab` Esta función permite al usuario moverse con las teclas (w, d, s, a), devuelve el número de pasos (se tiene en cuenta en la puntuación) y se acaba cuando llega a la meta.
+`jugar_lab` Esta función permite al usuario moverse con las teclas (w, d, s, a), devuelve el número de pasos  y se acaba cuando llega a la meta.
 
+`ti=clock();`
+`while(v_x[i-1]!=x_fin||v_y[i-1]!=y_fin){//Mientras no se llegá a la meta`
+	`tf=clock();`
+	`if((tf-ti)/CLOCKS_PER_SEC>0.2){//Es decir tiempo entre pasos es al menos de 0.2 segundos`
+		`ti=clock();`
+		`system("cls");`
+		`imprime_matriz_lab(mapa,v_x[i],v_y[i],x_fin,y_fin);`
+		`i++;`
+	`}`
+`}`
+Esta parte del código hace que la maquina resuelva el el laberinto (por el camino más corto) moviendo la O a la M (0.2 segundos entre pasos). 
 
 
 ### [Vídeo del Laberinto](https://youtu.be/UkGLcjbR2rE)
