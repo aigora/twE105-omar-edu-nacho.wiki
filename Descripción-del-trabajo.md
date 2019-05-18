@@ -4,13 +4,17 @@ Hemos creado un programa que resuelve cualquier laberinto (que tenga solución) 
 
 * El laberinto pone la posición inicial y la meta de forma aleatoria (con ciertas condiciones).
 
-* El usuario juega con las letras w,a,s y d para moverse arriba, izquierda, abajo y derecha para llegar a la meta.
+* El usuario juega con las letras w, a, s y d para moverse arriba, izquierda, abajo y derecha para llegar a la meta.
 
 * La maquina resuelve el laberinto, da el número mínimo de pasos y dibuja el camino más corto con flechas.
 
 * Calcula la puntuación teniendo en cuenta el tiempo tardado y si se ha hecho en pocos pasos.
 
 * Guarda la puntuación en un fichero y muestra el top 10.
+
+La función más importante del Laberinto es `avanzar_4_sentidos` es una función recursiva, que desde un punto inicial se expande en 4 dirección (arriba,derecha,abajo,izquierda) y se puede a expandir en esos 4 puntos, pero con unas condiciones entre ellas que no haya pared (X o -1) en esa posición y que no se expanda a una posición donde se llegó en menos pasos (en cada casilla se va poniendo el número de pasos necesarios para llegar a la casilla desde la posición inicial), que no se salga de la matriz y que por ejemplo si en la meta hay el número 20 (se llegó en 20 pasos) y por una rama va por el número 21, pues que no siga esta rama. Mientras se expande en cada dirección se va guardando las posiciones de los puntos seguidos en un vector llamado `puntos_camino` y cada vez que se llega a la meta se pasa esas posiciones a a los vectores `v_x` y `v_y` como cada vez se llega a la matriz por un camino más corto, al final en esos vectores quedan las posiciones (en orden) del camino más corto.
+
+Si quiere ver gráficamente cómo funciona un resolvedor de laberinto, le recomiendo este [https://www.youtube.com/watch?v=GBkOXoQoi-M](Vídeo).
 
 ### [Vídeo del Laberinto](https://youtu.be/UkGLcjbR2rE)
 
@@ -49,6 +53,6 @@ Hemos hecho una replica del Buscaminas Clásico, que tiene las siguientes caract
 
 # Puntuación
 
-Después de ganar en alguno de los juegos, el usuario puede guardar su puntuación con un Nickname, los cuales se guardan en un fichero de esta forma "Nickname.puntuación\n", después los lee, los ordena y muestra el top 10 la función Puntuaciones.
+Después de ganar en alguno de los juegos, el usuario puede guardar su puntuación con un Nickname, los cuales se guardan en un fichero de esta forma "Nickname.puntuación\n", después los lee, los ordena y muestra el top 10 la función `Puntuaciones`.
 De esta forma:
 ![](https://github.com/aigora/twE105-omar-edu-nacho/blob/master/images/Buscaminas/Puntuaciones.png)
