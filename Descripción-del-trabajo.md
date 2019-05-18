@@ -73,6 +73,6 @@ La función `jugar` imprime los elementos de la matriz como ".", menos los punto
 
 # Puntuación
 
-Después de ganar en alguno de los juegos, el usuario puede guardar su puntuación con un Nickname, los cuales se guardan en un fichero de esta forma "Nickname.puntuación\n", después los lee, los ordena y muestra el top 10 la función `Puntuaciones`.
+Después de ganar, el usuario puede guardar su puntuación con un Nickname, los cuales se guardan en un fichero de esta forma "Nickname.puntuación\n", después los lee, los ordena y muestra el top 10 la función `Puntuaciones`.
 De esta forma:
 ![](https://github.com/aigora/twE105-omar-edu-nacho/blob/master/images/Buscaminas/Puntuaciones.png)
