@@ -16,6 +16,8 @@ La función más importante del Laberinto es `avanzar_4_sentidos` es una funció
 
 Si quiere ver gráficamente cómo funciona un resolvedor de laberinto, le recomiendo este [vídeo](https://www.youtube.com/watch?v=GBkOXoQoi-M).
 
+Ya tenemos las posiciones que del camino más corto y ahora una función muy interesante es `imprime_matriz_con_flechas` lo que hace es resta una posición con la anterior ejem (3,2)-(3,3)=(0,-1) -1 en el eje Y significa que se ha movido hacía arriba por lo que dibujará en esa posición `^`, otro ejem (2,7)-(1,7)=(1,0) 1 en eje X significa un movimiento a la derecha, dibujará `>`, etc...(<,>,v,^).
+
 ### [Vídeo del Laberinto](https://youtu.be/UkGLcjbR2rE)
 
 # Buscaminas:
