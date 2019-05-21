@@ -22,7 +22,6 @@ Este es el resultado:
 
 ![](https://github.com/aigora/twE105-omar-edu-nacho/blob/master/images/Laberinto/mapa_con_flechas_lab.png)
 
-
 `jugar_lab` Esta función permite al usuario moverse con las teclas (w, d, s, a), devuelve el número de pasos y se acaba cuando llega a la meta.
 
 `ti=clock();`
