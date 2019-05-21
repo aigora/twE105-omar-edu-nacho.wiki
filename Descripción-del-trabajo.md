@@ -16,7 +16,12 @@ La función más importante del Laberinto es `avanzar_4_sentidos` es una funció
 
 Si quiere ver gráficamente cómo funciona un resolvedor de laberinto, le recomiendo este [vídeo](https://www.youtube.com/watch?v=GBkOXoQoi-M).
 
-Ya tenemos las posiciones del camino más corto y ahora una función muy interesante también es `imprime_matriz_con_flechas` lo que hace es la resta de las coordenadas de una posición y la anterior ejem (3,2)-(3,3)=(0,-1) -1 en el eje Y significa que se ha movido hacía arriba por lo que dibujará en esa posición `^`, otro ejem (2,7)-(1,7)=(1,0) 1 en eje X significa un movimiento a la derecha, dibujará `>`, etc...(<,>,v,^). Esta función se apoya en la función `Resta` que devuelve 2 valores (resta en el eje X e Y) uno mediante la función y otro mediante un puntero. 
+Ya tenemos las posiciones del camino más corto y ahora una función muy interesante también es `imprime_matriz_con_flechas` lo que hace es la resta de las coordenadas de una posición y la anterior ejem (3,2)-(3,3)=(0,-1) -1 en el eje Y significa que se ha movido hacía arriba por lo que dibujará en esa posición `^`, otro ejem (2,7)-(1,7)=(1,0) 1 en eje X significa un movimiento a la derecha, dibujará `>`, etc...(<,>,v,^). Esta función se apoya en la función `Resta` que devuelve 2 valores (resta en el eje X e Y) uno mediante la función y otro mediante un puntero.
+
+Este es el resultado:
+
+![](https://github.com/aigora/twE105-omar-edu-nacho/blob/master/images/Laberinto/mapa_con_flechas_lab.png)
+
 
 `jugar_lab` Esta función permite al usuario moverse con las teclas (w, d, s, a), devuelve el número de pasos y se acaba cuando llega a la meta.
 
