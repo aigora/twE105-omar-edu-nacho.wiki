@@ -45,7 +45,7 @@ Esta parte del código hace que la maquina resuelva el laberinto (por el camino 
 
 Hemos programado un ahorcado basado en el clásico juego de mesa. Dicho ahorcado cuenta con cuatro categorías (películas, series, música y deportes). El usuario al comenzar tiene la opción de elegir una de estas, y a partir de ese instante, el cronómetro empezará y tendrás que resolver la frase en el menor tiempo posible, con el menor número de intentos.
 El juego cuenta con 40 frases distintas para que el usuario no se aburra.
-Dentro de la función 'Ahorcado' principalmente se encuentra un switch donde poder elegir la categoría, y tb cuenta con otra función llamada 'numaleatorio' que genera un numero aleatorio para poder elegir la frase.
+Dentro de la función 'Ahorcado' principalmente se encuentra un switch donde poder elegir la categoría, y también cuenta con otra función llamada 'numaleatorio' que genera un numero aleatorio para poder elegir la frase.
 
 ![](https://github.com/aigora/twE105-omar-edu-nacho/blob/master/images/Ahorcado/Categorías.png)
 
