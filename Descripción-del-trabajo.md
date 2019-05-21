@@ -12,6 +12,8 @@ Hemos creado un programa que resuelve cualquier laberinto (que tenga solución) 
 
 * Guarda la puntuación en un fichero y muestra el top 10.
 
+![](https://github.com/aigora/twE105-omar-edu-nacho/blob/master/images/Laberinto/mapa_lab.png)
+
 La función más importante del Laberinto es `avanzar_4_sentidos` es una función recursiva, que desde un punto inicial se expande en 4 dirección (arriba, derecha, abajo, izquierda) y se vuelve a expandir en esos 4 puntos, pero con unas condiciones (para controlar su crecimiento) entre ellas que no haya pared (X o -1) en esa posición, que no se expanda a una posición donde se llegó en menos pasos (en cada casilla se va poniendo el número de pasos necesarios para llegar a la casilla desde la posición inicial), que no se salga de la matriz y que por ejemplo si en la meta hay el número 20 (se llegó en 20 pasos) y por una rama va por el número 21, pues que no siga por esa rama. Mientras se expande en cada dirección se va guardando las posiciones de los puntos seguidos en un vector llamado `puntos_camino` y cada vez que se llega a la meta se pasa esas posiciones a los vectores `v_x` y `v_y` como cada vez se llega a la meta por un camino más corto, al final en esos vectores quedan las posiciones (en orden) del camino más corto a la meta.
 
 Si quiere ver gráficamente cómo funciona un resolvedor de laberinto, le recomiendo este [vídeo](https://www.youtube.com/watch?v=GBkOXoQoi-M).
@@ -23,8 +25,6 @@ Este es el resultado:
 ![](https://github.com/aigora/twE105-omar-edu-nacho/blob/master/images/Laberinto/mapa_con_flechas_lab.png)
 
 `jugar_lab` Esta función permite al usuario moverse con las teclas (w, d, s, a), devuelve el número de pasos y se acaba cuando llega a la meta.
-
-![](https://github.com/aigora/twE105-omar-edu-nacho/blob/master/images/Laberinto/mapa_lab.png)
 
 `ti=clock();`
 `while(v_x[i-1]!=x_fin||v_y[i-1]!=y_fin){//Mientras no se llegá a la meta`
