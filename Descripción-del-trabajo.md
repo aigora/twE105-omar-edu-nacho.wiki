@@ -24,6 +24,8 @@ Este es el resultado:
 
 `jugar_lab` Esta función permite al usuario moverse con las teclas (w, d, s, a), devuelve el número de pasos y se acaba cuando llega a la meta.
 
+![](https://github.com/aigora/twE105-omar-edu-nacho/blob/master/images/Laberinto/mapa_lab.png)
+
 `ti=clock();`
 `while(v_x[i-1]!=x_fin||v_y[i-1]!=y_fin){//Mientras no se llegá a la meta`
 	`tf=clock();`
